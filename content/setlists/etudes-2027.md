@@ -12,4 +12,5 @@ songs:
   - white-christmas-berlin
   - silent-night-burrell
 ---
+
 Practice daily, record once a week, perform once a month. Not perfect, just consistent.
