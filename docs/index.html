@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recordings and setlists</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;800&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sleeve:#ecebe4;--paper:#f8f8f4;--ink:#1d1a18;--wood:#4a2a22;--blue:#23479a}
+@media(prefers-color-scheme:dark){:root{--sleeve:#241a18;--paper:#191615;--ink:#e9e6dc;--wood:#cfa999;--blue:#91adf0}}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;grid:"nav main" minmax(0,1fr) "bar bar" auto/minmax(14rem,22rem) 1fr;background:var(--paper);color:var(--ink);font:1.05rem/1.55 Newsreader,Georgia,serif}
+nav,main{overflow:auto;padding:2rem}
+nav{grid-area:nav;background:var(--sleeve)}
+main{grid-area:main}
+h1,h2,h3,nav,dl,button,footer{font-family:"Libre Franklin",Helvetica,sans-serif}
+h1{font-size:1.1rem;font-weight:800;margin:0 0 2rem}
+h2{font-size:clamp(2rem,5vw,4rem);font-weight:800;line-height:1;letter-spacing:-.03em;margin:0 0 1.5rem;color:var(--wood)}
+h3{font-size:1rem;border-bottom:2px solid var(--ink);padding-bottom:.3rem}
+ol{padding-left:1.5rem}li{padding:.15rem 0}
+a{color:inherit;text-underline-offset:3px}nav a{text-decoration:none}
+a:hover,a[aria-current]{color:var(--blue);text-decoration:underline}
+article{max-width:42rem}
+dl{display:grid;grid-template-columns:7rem 1fr;gap:.25rem 1rem;font-size:.9rem}
+dt{font-weight:800}dd{margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
+button{border:1.5px solid var(--blue);background:none;color:var(--blue);padding:.45rem .9rem;cursor:pointer}
+button:hover{background:var(--blue);color:var(--paper)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+iframe{width:100%;border:0;height:70vh}.screen iframe{height:auto;aspect-ratio:16/9}
+.empty{font-style:italic}
+footer{grid-area:bar;display:flex;gap:1rem;align-items:center;padding:.6rem 2rem;border-top:2px solid var(--ink);font-size:.85rem}
+audio{flex:1;min-width:0}
+@media(max-width:44rem){body{grid:"nav" minmax(0,35%) "main" minmax(0,1fr) "bar" auto/100%}nav,main{padding:1rem}footer{flex-wrap:wrap;padding:.5rem 1rem}audio{flex-basis:100%}}
+</style>
+</head>
+<body>
+<nav aria-label="Setlists"><h1>Setlists</h1><section><h3><a href="#set-etudes-2027">Études</a></h3></section></nav>
+<main><article id="set-etudes-2027" hidden><h2>Études</h2><div class="notes"><p>Practice daily, record once a week, perform once a month. Not perfect, just consistent.</p></div><ol><li><a href="#black-swan-blues">Black Swan Blues</a></li><li><a href="#freight-train">Freight Train</a></li><li><a href="#fur-edith">Für Edith</a></li><li><a href="#arbutus-trail">Arbutus Trail</a></li><li><a href="#hava-nagila">Hava Nagila</a></li><li><a href="#were-going-to-be-friends">We&#x27;re Going To Be Friends</a></li><li><a href="#one-more-cup-of-coffee">One More Cup of Coffee</a></li><li><a href="#white-christmas-berlin">White Christmas</a></li><li><a href="#silent-night-burrell">Silent Night</a></li></ol></article><article id="black-swan-blues" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>Black Swan Blues</h2><dl><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="freight-train" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>Freight Train</h2><dl><dt>Composer</dt><dd>Elizabeth Cotten</dd><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="fur-edith" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>Für Edith</h2><dl><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="arbutus-trail" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>Arbutus Trail</h2><dl><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="hava-nagila" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>Hava Nagila</h2><dl><dt>Composer</dt><dd>Traditional</dd><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="were-going-to-be-friends" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>We&#x27;re Going To Be Friends</h2><dl><dt>Composer</dt><dd>Jack White</dd><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="one-more-cup-of-coffee" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>One More Cup of Coffee</h2><dl><dt>Composer</dt><dd>Bob Dylan</dd><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="white-christmas-berlin" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>White Christmas</h2><dl><dt>Composer</dt><dd>Irving Berlin</dd><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article><article id="silent-night-burrell" hidden><p><a href="#set-etudes-2027">Back to Études</a></p><h2>Silent Night</h2><dl><dt>Composer</dt><dd>Franz Gruber</dd><dt>Performer</dt><dd>Marcus</dd></dl><div class="actions"></div><p class="empty">No recordings yet.</p><div class="screen"></div><div class="notes"></div></article></main>
+<footer><span id="now">Nothing playing</span><audio id="player" controls preload="none"></audio></footer>
+<script>
+const $ = s => document.querySelector(s), player = $("#player");
+function show() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const target = document.getElementById(id) || $("article");
+  document.querySelectorAll(".screen").forEach(s => s.innerHTML = "");  // stops videos
+  document.querySelectorAll("article").forEach(a => a.hidden = a !== target);
+  document.querySelectorAll("nav a").forEach(a =>
+    a.toggleAttribute("aria-current", !!target && a.hash === "#" + target.id));
+  $("main").scrollTop = 0;
+}
+addEventListener("hashchange", show);
+show();
+addEventListener("click", ev => {
+  const b = ev.target.closest("button");
+  if (!b) return;
+  if (b.classList.contains("take")) {
+    player.src = b.dataset.src;
+    $("#now").textContent = b.dataset.title;
+    player.play();
+  } else {
+    player.pause();
+    b.closest("article").querySelector(".screen").innerHTML =
+      `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1" title="YouTube performance" allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  }
+});
+</script>
+</body>
+</html>
