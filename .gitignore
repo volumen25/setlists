@@ -23,8 +23,6 @@ __pycache__/
 *.so
 *.egg
 *.egg-info/
-dist/
-build/
 .venv/
 .env
 
@@ -40,28 +38,12 @@ build/
 *.swo
 *.swn
 
-# ----------------------------
-# Generated content directories
-# ----------------------------
-# Temporary HTML fragments created during build
-ssg/fragments/
-
-# Copied markdown files from source (generated, not original)
-content/
-fragments/
-
-# ----------------------------
-# Build output
-# ----------------------------
-# Keep docs/ tracked for GitHub Pages deployment
-# docs/ is NOT ignored
 
 # ----------------------------
 # Testing (if added later)
 # ----------------------------
 .pytest_cache/
 .coverage
-htmlcov/
 .tox/
 
 # ----------------------------
