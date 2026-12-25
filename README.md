@@ -26,6 +26,7 @@ Use the local server: YouTube embeds usually fail from a file:// page.
     content/songs/         one Markdown file per song
     scores/                LilyPond sources
     docs/                  generated site, served by GitHub Pages
+    docs/fonts/            Courier Prime, self-hosted (SIL Open Font License)
     docs/media/            audio recordings (originals), plus generated PDF and MIDI
 
 ## Adding things
