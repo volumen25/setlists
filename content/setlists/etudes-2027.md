@@ -2,6 +2,7 @@
 title: Études
 year: 2027
 songs:
+  - the-little-drummer-boy
   - black-swan-blues
   - freight-train
   - fur-edith
