@@ -5,37 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lily Pond</title>
 <link rel="icon" href="favicon.ico">
-<style>
-@font-face{font-family:"Courier Prime";font-weight:400;font-display:swap;src:url("fonts/courier-prime-latin-400-normal.woff2") format("woff2")}
-@font-face{font-family:"Courier Prime";font-weight:700;font-display:swap;src:url("fonts/courier-prime-latin-700-normal.woff2") format("woff2")}
-:root{--font:"Courier Prime","Courier New",Courier,monospace;color-scheme:light dark;--sleeve:#ecebe4;--paper:#f8f8f4;--ink:#1d1a18;--wood:#4a2a22;--blue:#23479a}
-@media(prefers-color-scheme:dark){:root{--sleeve:#241a18;--paper:#191615;--ink:#e9e6dc;--wood:#cfa999;--blue:#91adf0}}
-*{box-sizing:border-box}
-body{margin:0;height:100dvh;display:grid;grid:"nav main" minmax(0,1fr) "bar bar" auto/minmax(14rem,22rem) 1fr;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--font)}
-nav,main{overflow:auto;padding:2rem}
-nav{grid-area:nav;background:var(--sleeve)}
-main{grid-area:main}
-h1,h2,h3,nav,dl,button,footer{font-family:var(--font)}
-h1{font-size:1.1rem;font-weight:700;margin:0 0 2rem}
-h2{font-size:clamp(2rem,5vw,4rem);font-weight:400;line-height:1.1;margin:0 0 1.5rem;color:var(--wood)}
-h3{font-size:1rem;border-bottom:2px solid var(--ink);padding-bottom:.3rem}
-ol{padding-left:1.5rem}li{padding:.15rem 0}
-a{color:inherit;text-underline-offset:3px}nav a{text-decoration:none}
-a:hover,a[aria-current]{color:var(--blue);text-decoration:underline}
-article{max-width:42rem}
-dl{display:grid;grid-template-columns:7rem 1fr;gap:.25rem 1rem;font-size:.9rem}
-dt{font-weight:700}dd{margin:0}
-.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
-button{border:1.5px solid var(--blue);background:none;color:var(--blue);padding:.45rem .9rem;cursor:pointer}
-button:hover{background:var(--blue);color:var(--paper)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-iframe{width:100%;border:0;height:70vh}.screen iframe{height:auto;aspect-ratio:16/9}
-.empty{font-style:italic}
-footer{margin-top:3rem;border-top:1px solid;padding-top:.5rem;font-size:.85rem}
-.bar{grid-area:bar;display:flex;gap:1rem;align-items:center;padding:.6rem 2rem;border-top:2px solid var(--ink);font-size:.85rem}
-audio{flex:1;min-width:0}
-@media(max-width:44rem){body{grid:"nav" minmax(0,35%) "main" minmax(0,1fr) "bar" auto/100%}nav,main{padding:1rem}.bar{flex-wrap:wrap;padding:.5rem 1rem}audio{flex-basis:100%}}
-</style>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Lily Pond" href="feed.xml">
 </head>
 <body>
 <nav aria-label="Setlists"><h1><a href="#home">Lily Pond</a></h1>{{nav}}</nav>

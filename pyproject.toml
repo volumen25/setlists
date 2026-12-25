@@ -2,10 +2,11 @@
 name = "guitar-site"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["markdown", "pyyaml"]
+dependencies = ["html5lib", "pyyaml"]
 
 [project.scripts]
 build = "build:main"
+publish = "build:publish"
 
 [build-system]
 requires = ["setuptools>=68"]
@@ -13,3 +14,9 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 py-modules = ["build"]
+
+[tool.site]
+url = ""  # empty: derived from the GitHub remote
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF"]

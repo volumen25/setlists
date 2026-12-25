@@ -5,20 +5,21 @@ This webpage is built with Claude on 2026-12-24 using this prompt:
 > Develop a single-page website designed to consolidate audio recordings and YouTube performances. The interface should feature a minimalist aesthetic and operate within a single browser window. The site will be generated from Markdown files, LilyPond-produced MIDI and PDF files, and UV-powered Python scripts. Songs will be organized into setlists, each accompanied by metadata analogous to traditional CD and LP liner notes.
 
 ## Requirements
+[uv](https://docs.astral.sh/uv/), [LilyPond](https://lilypond.org/) and [pandoc](https://pandoc.org/). Optional: `brew install vnu` for full HTML validation.
 
-[uv](https://docs.astral.sh/uv/) and [LilyPond](https://lilypond.org/).
+## Build and publish
 
-## Build and preview
+    uv run build                  # generate and validate docs/
+    python3 -m http.server -d docs 8000
+    uv run publish "message"      # pull, build, validate, commit, push
 
-    uv run build
-    python3 -m http.server -d docs 8000     # http://localhost:8000
-
-Use the local server: YouTube embeds usually fail from a file:// page.
+Pandoc and LilyPond run only for changed sources. Delete `docs/media/<name>.sha256` to force a score to re-engrave. The feed is `docs/feed.xml`; dates come from `recorded:` or `YYYY-MM-DD` in recording names.
 
 ## Layout
 
     build.py               site generator
-    template.html          page design and player
+    template.html          page structure and player
+    docs/style.css         page design (edit here)
     pyproject.toml         dependencies and the `build` command
     favicon.ico            browser tab icon
     content/intro.md       home page paragraph
@@ -30,7 +31,6 @@ Use the local server: YouTube embeds usually fail from a file:// page.
     docs/media/            audio recordings (originals), plus generated PDF and MIDI
 
 ## Adding things
-
 - **Setlist:** `content/setlists/<name>.md` with `title`, `year` and a `songs` list. The text below is its note.
 - **Song:** `content/songs/<slug>.md`, then list the slug in a setlist.
 - **Liner notes:** write below the second `---`. Empty credit fields are hidden.
@@ -39,6 +39,5 @@ Use the local server: YouTube embeds usually fail from a file:// page.
 - **YouTube:** a list under `youtube:`, each a URL or `Label: URL`.
 - **MIDI playback:** open the .midi from `docs/media/` in GarageBand, export the audio as `docs/media/<slug>-midi.m4a`, then build again.
 
-## Publish
-
-Run `uv run build`, commit and push. In GitHub, **Settings → Pages** should deploy from your branch's `/docs` folder.
+## Hosting
+In GitHub, **Settings → Pages** should deploy from your branch's `/docs` folder.
