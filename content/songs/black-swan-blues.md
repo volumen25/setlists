@@ -6,8 +6,8 @@ performer:
 key:
 tempo:
 form: "12-bar blues"
-recorded:
-gear:
+recorded: "2021"
+gear: "Telecaster, Fender Blues Junior III amp"
 youtube: ["https://youtu.be/https://youtu.be/tfthHwNY7yo?si=JdUWmzTpDlQaRK98"]
 ---
 

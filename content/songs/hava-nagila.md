@@ -7,7 +7,7 @@ key:
 tempo:
 form:
 recorded:
-gear:
+gear: "Les Paul, Fender Blues Junior III amp"
 youtube: ["https://youtu.be/https://youtu.be/sbRRqz91b_M?si=AP6kLOrqnGreHI1g"]
 ---
 
