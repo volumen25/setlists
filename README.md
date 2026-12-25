@@ -1,7 +1,7 @@
 # Guitar site
 
     uv run build
-    python3 -m http.server -d dist 8000                  # http://localhost:8000
+    python3 -m http.server -d docs 8000                  # http://localhost:8000
 
 Use the local server: YouTube embeds usually fail from a file:// page.
 
@@ -12,6 +12,6 @@ Use the local server: YouTube embeds usually fail from a file:// page.
 - Audio: `media/<slug>-2026-12-24.m4a` (also .mp3, .wav).
 - YouTube: `youtube: ["https://youtu.be/VIDEO_ID"]`
 
-To hear a score, open its .midi from `dist/media/` in GarageBand, export the audio
+To hear a score, open its .midi from `docs/media/` in GarageBand, export the audio
 and save it as `media/<slug>-midi.m4a`, then build again.
 Included .ly files must not be named `<slug>-*.ly`, or they are engraved on their own.
