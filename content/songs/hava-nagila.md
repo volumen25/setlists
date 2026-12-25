@@ -11,4 +11,4 @@ gear:
 youtube: []
 ---
 
-Hava Nagila is a traditional folk song that has become a popular celebratory tune at weddings and other joyous occasions. The song's title translates to "Let us rejoice" in Hebrew, and its lively melody encourages dancing and celebration.
+Meaning “Let us rejoice” in Hebrew, the traditional folk song Hava Nagila is a popular celebratory tune whose spirited melody inspires dancing and festivity at weddings and joyous events.
