@@ -6,6 +6,7 @@ songs:
   - pipeline
   - corrina-corrina
   - hava-nagila
+  - trouble-in-mind
   - nocturne
 ---
 
