@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recordings and setlists</title>
+<title>Lily Pond</title>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;800&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--sleeve:#ecebe4;--paper:#f8f8f4;--ink:#1d1a18;--wood:#4a2a22;--blue:#23479a}
@@ -29,15 +29,16 @@ button:hover{background:var(--blue);color:var(--paper)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 iframe{width:100%;border:0;height:70vh}.screen iframe{height:auto;aspect-ratio:16/9}
 .empty{font-style:italic}
-footer{grid-area:bar;display:flex;gap:1rem;align-items:center;padding:.6rem 2rem;border-top:2px solid var(--ink);font-size:.85rem}
+footer{margin-top:3rem;border-top:1px solid;padding-top:.5rem;font-size:.85rem}
+.bar{grid-area:bar;display:flex;gap:1rem;align-items:center;padding:.6rem 2rem;border-top:2px solid var(--ink);font-size:.85rem}
 audio{flex:1;min-width:0}
-@media(max-width:44rem){body{grid:"nav" minmax(0,35%) "main" minmax(0,1fr) "bar" auto/100%}nav,main{padding:1rem}footer{flex-wrap:wrap;padding:.5rem 1rem}audio{flex-basis:100%}}
+@media(max-width:44rem){body{grid:"nav" minmax(0,35%) "main" minmax(0,1fr) "bar" auto/100%}nav,main{padding:1rem}.bar{flex-wrap:wrap;padding:.5rem 1rem}audio{flex-basis:100%}}
 </style>
 </head>
 <body>
-<nav aria-label="Setlists"><h1>Setlists</h1>{{nav}}</nav>
+<nav aria-label="Setlists"><h1><a href="#home">Lily Pond</a></h1>{{nav}}</nav>
 <main>{{articles}}</main>
-<footer><span id="now">Nothing playing</span><audio id="player" controls preload="none"></audio></footer>
+<div class="bar"><span id="now">Nothing playing</span><audio id="player" controls preload="none"></audio></div>
 <script>
 const $ = s => document.querySelector(s), player = $("#player");
 function show() {
@@ -49,6 +50,8 @@ function show() {
     a.toggleAttribute("aria-current", !!target && a.hash === "#" + target.id));
   $("main").scrollTop = 0;
 }
+const year = new Date().getFullYear();
+if (year > 2026) $("#year").textContent = `2026–${year}`;
 addEventListener("hashchange", show);
 show();
 addEventListener("click", ev => {

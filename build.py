@@ -1,4 +1,4 @@
-"""Build dist/index.html from content/, scores/ and media/.  Usage: uv run build"""
+"""Build docs/index.html from content/, scores/ and media/.  Usage: uv run build"""
 
 import html
 import re
@@ -10,7 +10,7 @@ import markdown
 import yaml
 
 ROOT = Path(__file__).parent
-DIST, OUT = ROOT / "dist", ROOT / "dist" / "media"
+DIST, OUT = ROOT / "docs", ROOT / "docs" / "media"
 FIELDS = [
     "composer",
     "arranger",
@@ -129,6 +129,7 @@ def song_html(slug, meta, notes):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    (DIST / ".nojekyll").touch()  # GitHub Pages: serve files as they are
     nav, articles, done = [], [], set()
     setlists = [(p, *load(p)) for p in (ROOT / "content/setlists").glob("*.md")]
     setlists.sort(key=lambda s: str(s[1].get("year", "")), reverse=True)
@@ -156,6 +157,12 @@ def main():
             f'<article id="{e(sid)}" hidden><h2>{e(meta["title"])}</h2>'
             f'<div class="notes">{notes}</div><ol>{"".join(items)}</ol></article>',
         )
+    _, intro = load(ROOT / "content/intro.md")
+    articles.insert(
+        0,
+        f'<article id="home"><h2>Lily Pond</h2><div class="notes">{intro}</div>'
+        '<footer>&copy; <span id="year">2026</span></footer></article>',
+    )
     page = (ROOT / "template.html").read_text(encoding="utf-8")
     page = page.replace("{{nav}}", "".join(nav)).replace(
         "{{articles}}", "".join(articles)
