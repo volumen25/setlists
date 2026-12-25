@@ -1,11 +1,11 @@
 ---
 title: "Blues For Captain Grant Coburn"
-composer: Bob Dylan
+composer: 
 arranger:
-performer: Marcus
+performer: 
 key:
 tempo:
-form:
+form: "12-bar blues"
 recorded:
 gear:
 youtube: ["https://youtu.be/https://youtu.be/OftGntNSKcE?si=1-F6XX_SU6Ht-I4g"]

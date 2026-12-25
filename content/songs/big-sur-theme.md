@@ -2,7 +2,7 @@
 title: "Big Sur Theme"
 composer: 
 arranger:
-performer: Marcus
+performer: 
 key:
 tempo:
 form:

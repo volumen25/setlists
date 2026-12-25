@@ -2,7 +2,7 @@
 title: "Okinawa Skies"
 composer: 
 arranger:
-performer: Marcus
+performer: 
 key:
 tempo:
 form:

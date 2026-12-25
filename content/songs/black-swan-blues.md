@@ -2,7 +2,7 @@
 title: "Black Swan Blues"
 composer: 
 arranger:
-performer: Marcus
+performer: 
 key:
 tempo:
 form:

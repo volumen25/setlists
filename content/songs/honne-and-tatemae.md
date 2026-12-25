@@ -2,7 +2,7 @@
 title: "Honne and Tatemae"
 composer: 
 arranger:
-performer: Marcus
+performer: 
 key:
 tempo:
 form:
