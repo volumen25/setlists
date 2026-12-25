@@ -25,8 +25,8 @@ Use the local server: YouTube embeds usually fail from a file:// page.
     content/setlists/      one Markdown file per setlist
     content/songs/         one Markdown file per song
     scores/                LilyPond sources
-    media/                 audio recordings
-    docs/                  generated site (committed, served by GitHub Pages)
+    docs/                  generated site, served by GitHub Pages
+    docs/media/            audio recordings (originals), plus generated PDF and MIDI
 
 ## Adding things
 
@@ -34,9 +34,9 @@ Use the local server: YouTube embeds usually fail from a file:// page.
 - **Song:** `content/songs/<slug>.md`, then list the slug in a setlist.
 - **Liner notes:** write below the second `---`. Empty credit fields are hidden.
 - **Scores:** `scores/<slug>.ly` or `scores/<slug>-chords.ly`. For MIDI, the `\score` block needs both `\layout {}` and `\midi {}`. Don't name included files `<slug>-*.ly`, or they are engraved on their own.
-- **Audio:** `media/<slug>-2026-12-24.m4a` (also .mp3, .wav).
+- **Audio:** `docs/media/<slug>-2026-12-24.m4a` (also .mp3, .wav). These are the originals, so don't delete `docs/`.
 - **YouTube:** a list under `youtube:`, each a URL or `Label: URL`.
-- **MIDI playback:** open the .midi from `docs/media/` in GarageBand, export the audio as `media/<slug>-midi.m4a`, then build again.
+- **MIDI playback:** open the .midi from `docs/media/` in GarageBand, export the audio as `docs/media/<slug>-midi.m4a`, then build again.
 
 ## Publish
 

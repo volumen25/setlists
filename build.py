@@ -83,11 +83,10 @@ def take(path, label, title):
 def song_html(slug, meta, notes):
     title = meta["title"]
     takes, scores = [], []
-    for src in matches(ROOT / "media", slug):
+    for src in matches(OUT, slug):  # recordings live in docs/media
         if src.suffix.lower() in AUDIO:
-            shutil.copy2(src, OUT / src.name)
             label = src.stem.removeprefix(slug).strip("-") or "recording"
-            takes.append(take(OUT / src.name, label, title))
+            takes.append(take(src, label, title))
     for ly in (p for p in matches(ROOT / "scores", slug) if p.suffix == ".ly"):
         pdf, midi = engrave(ly)
         name = ly.stem.removeprefix(slug).strip("-") or "score"
