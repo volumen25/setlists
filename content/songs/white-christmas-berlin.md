@@ -2,13 +2,13 @@
 title: "White Christmas"
 composer: Irving Berlin
 arranger:
-performer: Marcus
+performer:
 key:
 tempo:
 form:
-recorded:
+recorded: "2025-11-30"
 gear:
-youtube: []
+youtube: ["https://youtu.be/https://youtu.be/c6w1cg4z-98?si=0npM9PuY6Wsm5ADG"]
 ---
 
 “White Christmas,” written by Irving Berlin for the 1942 film Holiday Inn, reminisces about an old-fashioned Christmas and won the Academy Award for Best Original Song.

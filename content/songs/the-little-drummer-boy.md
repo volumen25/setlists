@@ -2,7 +2,7 @@
 title: "The Little Drummer Boy"
 composer: 
 arranger:
-performer: Marcus
+performer:
 key:
 tempo:
 form:
