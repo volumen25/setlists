@@ -1,6 +1,6 @@
-# ----------------------------
-# OS-specific files
-# ----------------------------
+# Keep tracked: docs/ (published site and recordings) and uv.lock
+
+# OS files
 .DS_Store
 .AppleDouble
 .LSOverride
@@ -8,45 +8,20 @@
 Thumbs.db
 Desktop.ini
 
-# ----------------------------
 # Logs and temporary files
-# ----------------------------
 *.log
 *.tmp
 *.bak
 
-# ----------------------------
-# Python
-# ----------------------------
+# Python and uv
 __pycache__/
 *.py[cod]
-*.so
-*.egg
 *.egg-info/
 .venv/
 .env
+/build/
 
-# ----------------------------
-# Editor directories
-# ----------------------------
+# Editors
 .vscode/*
-# Allow shared workspace settings
 !.vscode/settings.json
-
-# Vim
-*.swp
-*.swo
-*.swn
-
-
-# ----------------------------
-# Testing (if added later)
-# ----------------------------
-.pytest_cache/
-.coverage
-.tox/
-
-# ----------------------------
-# uv specific
-# ----------------------------
-# Keep uv.lock tracked for reproducible builds
+*.sw[nop]
