@@ -4,6 +4,7 @@ uv run build               build and validate docs/
 uv run publish "message"   pull, build, validate, commit and push
 """
 
+import functools
 import hashlib
 import html
 import re
@@ -55,13 +56,20 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+@functools.cache
+def pandoc_version():
+    """For example 'pandoc 3.8', taken from the first line of --version."""
+    return run("pandoc", "--version", capture_output=True).stdout.splitlines()[0]
+
+
 def load(path):
     """Return front matter and HTML; pandoc runs only for new or changed text."""
     text, meta = path.read_text(encoding="utf-8"), {}
     if m := re.match(r"---\n(.*?)\n---\n?(.*)", text, re.DOTALL):
         meta, text = yaml.safe_load(m[1]) or {}, m[2]
     meta.setdefault("title", path.stem.replace("-", " ").title())
-    cached = CACHE / f"{digest(text.encode())}.html"
+    key = digest(f"{pandoc_version()}\n{text}".encode())
+    cached = CACHE / f"{key}.html"
     if not cached.exists():
         print(f"  pandoc: {path.relative_to(ROOT)}")
         result = run(
@@ -252,6 +260,7 @@ def generate():
     if (icon := ROOT / "favicon.ico").exists():
         shutil.copy2(icon, DOCS / icon.name)
     page = (ROOT / "template.html").read_text(encoding="utf-8")
+    page = page.replace("{{generator}}", e(pandoc_version()))
     page = page.replace("{{nav}}", "".join(nav))
     page = page.replace("{{articles}}", "".join(articles))
     (DOCS / "index.html").write_text(page, encoding="utf-8")
