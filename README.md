@@ -5,6 +5,7 @@ This webpage is built with Claude on 2026-12-24 using this prompt:
 > Develop a single-page website designed to consolidate audio recordings and YouTube performances. The interface should feature a minimalist aesthetic and operate within a single browser window. The site will be generated from Markdown files, LilyPond-produced MIDI and PDF files, and UV-powered Python scripts. Songs will be organized into setlists, each accompanied by metadata analogous to traditional CD and LP liner notes.
 
 ## Requirements
+
 [uv](https://docs.astral.sh/uv/), [LilyPond](https://lilypond.org/) and [pandoc](https://pandoc.org/). Optional: `brew install vnu` for full HTML validation.
 
 ## Build and publish
