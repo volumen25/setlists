@@ -20,6 +20,7 @@ Use the local server: YouTube embeds usually fail from a file:// page.
     build.py               site generator
     template.html          page design and player
     pyproject.toml         dependencies and the `build` command
+    favicon.ico            browser tab icon
     content/intro.md       home page paragraph
     content/setlists/      one Markdown file per setlist
     content/songs/         one Markdown file per song
