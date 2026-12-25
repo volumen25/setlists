@@ -8,7 +8,7 @@ tempo:
 form:
 recorded:
 gear:
-youtube: ["https://youtu.be/https://youtu.be/mC3B-4855xw?si=0HLg5yXjiJ0OXsO1"]
+youtube: ["https://youtu.be/https://youtu.be/ciNB_X6CCNw?si=Ip7iTsEz-YO0dt4P"]
 ---
 
-Good Morning Blues
+Good Morning Blues is a blues song written by
