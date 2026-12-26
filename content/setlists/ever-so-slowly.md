@@ -4,6 +4,7 @@ year: 2023
 songs:
   - walk-dont-run
   - pipeline
+  - yugen
   - corrina-corrina
   - hava-nagila
   - autumn-leaves

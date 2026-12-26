@@ -8,7 +8,10 @@ tempo:
 form:
 recorded:
 gear:
-youtube: ["https://youtu.be/https://youtu.be/28kG8epEmrg?si=SN5XVZB2WCV6aTvO"]
+youtube:
+  - https://youtu.be/28kG8epEmrg
+  - https://youtu.be/uHdGWN_s1Wg
 ---
 
-Big Sur Theme is a song by me. It is inspired by the breathtaking landscapes and serene beauty of Big Sur, California, capturing the essence of its coastal charm and natural splendor. When we traveled to Big Sur, Jack Keureach's book "Big Sur" was in my head through the entire journey.
+“Big Sur Theme” is my song, inspired by Big Sur, California’s coastal beauty and natural splendour. Throughout the trip, Jack Kerouac’s Big Sur was on my mind.
+

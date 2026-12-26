@@ -1,14 +1,16 @@
 ---
 title: "Pipeline"
-composer: 
+composer: "Brian Carman and Bob Spickard"
 arranger:
 performer: 
 key:
 tempo:
 form:
-recorded:
+recorded: "2020"
 gear:
-youtube: ["https://youtu.be/https://youtu.be/8_PaApjjKC8?si=V13M_kwclrtA9nTV"]
+youtube:
+  - https://youtu.be/8_PaApjjKC8
+  - https://youtu.be/6K_TbmrmiLY
 ---
 
-Pipeline is a surf rock instrumental song originally composed by Brian Carman and Bob Spickard. The song has been covered by many artists over the years and is known for its catchy melody and energetic guitar riffs. This arrangement, performed by me, showcases the iconic surf rock sound and rhythmic patterns that make "Pipeline" a timeless piece in the genre.
+Brian Carman and Bob Spickard’s surf rock instrumental “Pipeline” is renowned for its melody and riffs. This arrangement highlights the timbral qualities and rhythmic frameworks sustaining its resonance.

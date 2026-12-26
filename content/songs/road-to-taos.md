@@ -6,9 +6,15 @@ performer:
 key: E
 tempo:
 form:
-recorded:
+recorded: "2019"
 gear:
-youtube: ["https://youtu.be/https://youtu.be/SS3PzSF74EM?si=ky2BwkqE2rSo7X8x"]
+youtube:
+  - https://youtu.be/SS3PzSF74EM
+  - https://youtu.be/yepsepoNR0c
+  - hhttps://youtu.be/IqiqKh6V4tk
 ---
 
 Road to Taos is a beautiful instrumental piece that captures the essence of the journey to the historic town of Taos, New Mexico.
+
+
+
