@@ -1,0 +1,17 @@
+---
+title: "Arbutus Trail"
+composer: 
+arranger:
+performer: 
+key:
+tuning: "DADF#AD or EADGBE"
+tempo:
+form:
+recorded: "2021"
+gear: "Jaguar, Fender Blues Junior III amp"
+youtube:
+  - https://youtu.be/OftGntNSKcE
+  - https://youtu.be/s2iD1PJiJK0
+---
+
+Arbutus Trail is a song written by me. The song is a tribute to the journey and experiences of life.
