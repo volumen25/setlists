@@ -30,6 +30,7 @@ FIELDS = [
     "arranger",
     "performer",
     "key",
+    "tuning",
     "tempo",
     "form",
     "recorded",

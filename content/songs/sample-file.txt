@@ -1,0 +1,17 @@
+---
+title: "Blues For Captain Grant Coburn"
+composer: 
+arranger:
+performer: 
+key: E
+tuning: "EADGBE"
+tempo:
+form: "12-bar blues"
+recorded: "2021"
+gear: "Telecaster, Fender Blues Junior III amp"
+youtube:
+  - https://youtu.be/OftGntNSKcE
+  - https://youtu.be/s2iD1PJiJK0
+---
+
+Sample text for the song "Blues For Captain Grant Coburn". This section can include lyrics, background information, or any other relevant details about the song.

@@ -4,6 +4,7 @@ composer:
 arranger:
 performer: 
 key: D
+tuning: "DADF#AD"
 tempo:
 form: Rondo
 recorded:

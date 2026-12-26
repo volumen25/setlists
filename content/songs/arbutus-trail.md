@@ -4,6 +4,7 @@ composer:
 arranger:
 performer: 
 key:
+tuning: "DADF#AD"
 tempo:
 form:
 recorded: "2021"
