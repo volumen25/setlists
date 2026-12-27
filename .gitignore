@@ -1,0 +1,28 @@
+# Keep tracked: docs/ (published site and recordings) and uv.lock
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Python and uv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.cache/
+.env
+/build/
+
+# Editors
+.vscode/*
+!.vscode/settings.json
+*.sw[nop]

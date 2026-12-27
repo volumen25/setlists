@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="{{generator}}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lily Pond</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Lily Pond" href="feed.xml">
+</head>
+<body>
+<nav aria-label="Setlists"><h1><a href="#home">Lily Pond</a></h1>{{nav}}</nav>
+<main>{{articles}}</main>
+<div class="bar"><span id="now">Nothing playing</span><audio id="player" controls preload="none"></audio></div>
+<script>
+const $ = s => document.querySelector(s), player = $("#player");
+function show() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const target = document.getElementById(id) || $("article");
+  document.querySelectorAll(".screen").forEach(s => s.innerHTML = "");  // stops videos
+  document.querySelectorAll("article").forEach(a => a.hidden = a !== target);
+  document.querySelectorAll("nav a").forEach(a =>
+    a.toggleAttribute("aria-current", !!target && a.hash === "#" + target.id));
+  $("main").scrollTop = 0;
+}
+const year = new Date().getFullYear();
+if (year > 2026) $("#year").textContent = `2026–${year}`;
+addEventListener("hashchange", show);
+show();
+addEventListener("click", ev => {
+  const b = ev.target.closest("button");
+  if (!b) return;
+  if (b.classList.contains("take")) {
+    player.src = b.dataset.src;
+    $("#now").textContent = b.dataset.title;
+    player.play();
+  } else {
+    player.pause();
+    b.closest("article").querySelector(".screen").innerHTML =
+      `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1" title="YouTube performance" allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  }
+});
+</script>
+</body>
+</html>
