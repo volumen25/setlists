@@ -29,12 +29,6 @@
       <pubDate>Sun, 26 Sep 2021 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Little Drummer Boy</title>
-      <link>https://volumen25.github.io/setlists/#the-little-drummer-boy</link>
-      <guid isPermaLink="false">https://volumen25.github.io/setlists/#the-little-drummer-boy:e0135b8a8f06</guid>
-      <enclosure url="https://volumen25.github.io/setlists/media/the-little-drummer-boy.m4a" length="4640288" type="audio/mp4" />
-    </item>
-    <item>
       <title>Black Swan Blues</title>
       <link>https://volumen25.github.io/setlists/#black-swan-blues</link>
       <guid isPermaLink="false">https://volumen25.github.io/setlists/#black-swan-blues:61b95aac0d37</guid>
@@ -65,6 +59,12 @@
       <guid isPermaLink="false">https://volumen25.github.io/setlists/#one-more-cup-of-coffee:ba7b2e68f651</guid>
     </item>
     <item>
+      <title>The Little Drummer Boy</title>
+      <link>https://volumen25.github.io/setlists/#the-little-drummer-boy</link>
+      <guid isPermaLink="false">https://volumen25.github.io/setlists/#the-little-drummer-boy:e0135b8a8f06</guid>
+      <enclosure url="https://volumen25.github.io/setlists/media/the-little-drummer-boy.m4a" length="4640288" type="audio/mp4" />
+    </item>
+    <item>
       <title>Silent Night</title>
       <link>https://volumen25.github.io/setlists/#silent-night-burrell</link>
       <guid isPermaLink="false">https://volumen25.github.io/setlists/#silent-night-burrell:228f573db52e</guid>
@@ -88,6 +88,12 @@
       <enclosure url="https://volumen25.github.io/setlists/media/yugen.m4a" length="5523008" type="audio/mp4" />
     </item>
     <item>
+      <title>Dr. Schertzer</title>
+      <link>https://volumen25.github.io/setlists/#dr-schertzer</link>
+      <guid isPermaLink="false">https://volumen25.github.io/setlists/#dr-schertzer:816b6dc880d4</guid>
+      <enclosure url="https://volumen25.github.io/setlists/media/dr-schertzer.m4a" length="2671659" type="audio/mp4" />
+    </item>
+    <item>
       <title>Corrina, Corrina</title>
       <link>https://volumen25.github.io/setlists/#corrina-corrina</link>
       <guid isPermaLink="false">https://volumen25.github.io/setlists/#corrina-corrina:2e7b44a71a19</guid>
@@ -97,12 +103,6 @@
       <title>Autumn Leaves</title>
       <link>https://volumen25.github.io/setlists/#autumn-leaves</link>
       <guid isPermaLink="false">https://volumen25.github.io/setlists/#autumn-leaves:42678efb33bb</guid>
-    </item>
-    <item>
-      <title>Dr. Schertzer</title>
-      <link>https://volumen25.github.io/setlists/#dr-schertzer</link>
-      <guid isPermaLink="false">https://volumen25.github.io/setlists/#dr-schertzer:816b6dc880d4</guid>
-      <enclosure url="https://volumen25.github.io/setlists/media/dr-schertzer.m4a" length="2671659" type="audio/mp4" />
     </item>
     <item>
       <title>500 Miles Electric</title>
