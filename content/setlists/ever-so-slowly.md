@@ -17,5 +17,3 @@ songs:
 ---
 
 Ever So Slowly is a multi-year setlist of songs, slowly learned and performed. I’ve archived over 600 recordings. Although I once abandoned them for the flaws in my playing, I now enjoy listening to them on weekends. What irony: time changes perspective.
-
-   
