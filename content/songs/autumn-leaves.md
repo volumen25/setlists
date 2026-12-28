@@ -1,6 +1,6 @@
 ---
 title: "Autumn Leaves"
-composer: "Jacques Prévert & Johnny Mercer"
+composer: "Joseph Kosma & Johnny Mercer"
 arranger:
 performer: 
 key:
@@ -13,4 +13,4 @@ youtube:
   - https://youtu.be/h4qeSPrEegk
 ---
 
-“Autumn Leaves” is the 1950 English adaptation by Johnny Mercer of Joseph Kosma’s 1945 French song “Les Feuilles mortes” (lyrics by Jacques Prévert). Roger Williams’ 1955 instrumental topped the US Billboard charts. Now a jazz standard, it has over a thousand commercial recordings by jazz and pop artists.
+Johnny Mercer adapted Joseph Kosma’s 1945 French song “Les Feuilles mortes” into English as “Autumn Leaves” in 1950. It became a jazz standard with over 1,000 recordings, and Roger Williams’ 1955 instrumental version topped the US Billboard charts. I still work on it occasionally.

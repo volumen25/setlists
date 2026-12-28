@@ -9,8 +9,8 @@ form:
 recorded: "2021"
 gear: "Telecaster, Blues Junior III"
 youtube:
-  - https://youtu.be/qxjfXs61ph4
-  - https://youtu.be/DcC9kA-uCPY
+  # - https://youtu.be/qxjfXs61ph4
+  # - https://youtu.be/DcC9kA-uCPY
   - https://youtu.be/xV6Aztix67U
 ---
 
