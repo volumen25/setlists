@@ -1,6 +1,5 @@
 \version "2.24.0"
 
-
 % Sounding pitches are entered; the treble_8 clef prints them as guitar notation.
 % \1 ... \6 are string numbers (they drive the TAB). Practice goal: 75% = 82 bpm.
 
@@ -345,21 +344,8 @@ music = {
   \layout { }
 }
 
+% MIDI only: one guitar part. 82 = practice goal; 110 = printed tempo.
 \score {
-  <<
-    \new ChordNames \harmony
-    \new StaffGroup <<
-      \new Staff \with { instrumentName = "Elec. Gtr." \omit StringNumber } {
-        \clef "treble_8" \music
-      }
-      \new TabStaff \with { stringTunings = #guitar-tuning } {
-        \clef moderntab \music
-      }
-    >>
-  >>
-  \layout { }
-  \midi {
-    \tempo 4 = 110
-    % Optional: \set Staff.midiInstrument = "electric guitar (clean)"
-  }
+  \new Staff \with { midiInstrument = "electric guitar (clean)" } \music
+  \midi { \tempo 4 = 82 }
 }
