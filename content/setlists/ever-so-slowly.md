@@ -16,4 +16,4 @@ songs:
   - nocturne
 ---
 
-Ever So Slowly is a multi-year setlist of songs, slowly learned and performed. I’ve archived over 600 recordings. Although I once abandoned them for the flaws in my playing, I now enjoy listening to them on weekends. What irony: time changes perspective.
+Ever So Slowly is a multi-year collection of slowly learned and slowly performed songs. I have archived over 600 recordings. Once discarded for their technical and musical imperfections, I now enjoy revisiting selected tracks on weekends. It is ironic how time changes one's perspective.
