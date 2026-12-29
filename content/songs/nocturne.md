@@ -7,7 +7,7 @@ key:
 tempo:
 form:
 recorded: "2023-08-06"
-gear: "Stratocaster"
+gear: "Stratocaster, Blues Junior III"
 youtube:
   - https://youtu.be/TN7te-l4zAc
 ---

@@ -7,7 +7,7 @@ key:
 tempo:
 form:
 recorded: "2025-11-30"
-gear: "Telecaster, Fender Blues Junior III"
+gear: "Telecaster, Blues Junior III"
 youtube:
   - https://youtu.be/c6w1cg4z-98
 ---

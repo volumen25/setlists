@@ -8,7 +8,7 @@ tempo:
 form:
 recorded:
 recorded: "2020"
-gear: "Stratocaster and Telecaster, Blues Junior III amp"
+gear: "Stratocaster and Telecaster, Blues Junior III"
 youtube:
   - https://youtu.be/CkgQnVz1jr4
   - https://youtu.be/vfkZNhhTne0

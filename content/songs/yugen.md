@@ -8,7 +8,7 @@ tuning: "DADF#AD"
 tempo:
 form:
 recorded: "2021"
-gear: "Stratocaster, Blues Junior III amp"
+gear: "Stratocaster, Blues Junior III"
 youtube:
   # - https://youtu.be/ymiiZpRSsb8
 ---

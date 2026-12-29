@@ -7,7 +7,7 @@ key:
 tempo: "90 bpm & 110 bpm"
 form:
 recorded: "2021-09-26"
-gear: "Jaguar"
+gear: "Jaguar, Blues Junior III"
 youtube:
   - https://youtu.be/5ocpJSl_a2Q
   - https://youtu.be/TD387HEw6js

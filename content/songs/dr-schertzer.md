@@ -8,7 +8,7 @@ tuning: "EADGBE"
 tempo:
 form: 
 recorded: "2018"
-gear: "Telecaster, Blues Junior III amp"
+gear: "Telecaster, Blues Junior III"
 <!-- youtube:
   - https://youtu.be/7lSlye1DHac -->
 ---

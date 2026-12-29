@@ -8,7 +8,7 @@ tuning: "EADGBE"
 tempo:
 form:
 recorded: "2018-09-15"
-gear: "Jaguar, Blues Junior III amp"
+gear: "Jaguar, Blues Junior III"
 youtube:
   # - https://youtu.be/OftGntNSKcE
   # - https://youtu.be/s2iD1PJiJK0

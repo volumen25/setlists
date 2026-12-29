@@ -7,7 +7,7 @@ key:
 tempo:
 form:
 recorded: "2018"
-gear: "Les Paul, Fender Blues Junior III"
+gear: "Les Paul, Blues Junior III"
 youtube:
   # - https://youtu.be/sbRRqz91b_M
 ---

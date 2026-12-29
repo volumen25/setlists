@@ -7,7 +7,7 @@ key:
 tempo:
 form:
 recorded: "2022-09-30"
-gear: "Jaguar"
+gear: "Jaguar, Blues Junior III"
 youtube:
   - https://youtu.be/nrfUdxOzaUQ
 ---

@@ -7,7 +7,7 @@ key: "G"
 tempo: "60 bpm"
 form:
 recorded: "2023-12-24"
-gear: "Les Paul, Fender Blues Junior III"
+gear: "Les Paul, Blues Junior III"
 youtube:
   - https://youtu.be/6Qi4qUY3vN0
 ---

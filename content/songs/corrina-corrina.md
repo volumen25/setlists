@@ -8,7 +8,7 @@ tuning: "DADF#AD"
 tempo: "90 bpm"
 form: 
 recorded:
-gear: 
+gear: "Stratocaster, Blues Junior III"
 youtube:
   - https://youtu.be/3_0E_A3R0mI
   # - https://youtu.be/OQUnUl7qdr8

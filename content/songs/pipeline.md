@@ -7,7 +7,7 @@ key:
 tempo:
 form:
 recorded: "2020"
-gear: "Les Paul, Blues Junior III amp"
+gear: "Les Paul, Blues Junior III"
 youtube:
   # - https://youtu.be/8_PaApjjKC8
   # - https://youtu.be/6K_TbmrmiLY
