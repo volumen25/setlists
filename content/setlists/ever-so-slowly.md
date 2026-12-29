@@ -16,4 +16,4 @@ songs:
   - nocturne
 ---
 
-Ever So Slowly is a multi-year collection of slowly learned and slowly performed songs. I have archived over 600 recordings. Once discarded for their technical and musical imperfections, I now enjoy revisiting selected tracks on weekends. It is ironic how time changes one's perspective.
+Ever So Slowly comprises songs that were learned and performed slowly over several years. I have archived more than 600 recordings. Previously abandoned due to technical and musical imperfections, I now enjoy revisiting selected tracks on weekends. It is ironic how time alters one’s perspective.
