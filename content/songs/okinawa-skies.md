@@ -7,9 +7,8 @@ key:
 tempo:
 form:
 recorded:
-gear: "Jaguar anf Blues Junior III amp"
+gear: "Jaguar, Blues Junior III"
 youtube:
-  - https://youtu.be/ciNB_X6CCNw
   - https://youtu.be/U2oi6Ay7fao
 ---
 
