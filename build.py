@@ -256,7 +256,7 @@ def generate():
     articles.insert(
         0,
         f'<article id="home"><h2>Lily Pond</h2><div class="notes">{intro}</div>'
-        '<footer>&copy; <span id="year">2026</span></footer></article>',
+        '<footer>Lily Pond <span id="year">2026</span></footer></article>',
     )
     if (icon := ROOT / "favicon.ico").exists():
         shutil.copy2(icon, DOCS / icon.name)
