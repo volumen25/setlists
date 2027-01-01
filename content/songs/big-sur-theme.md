@@ -13,5 +13,5 @@ youtube:
   - https://youtu.be/uHdGWN_s1Wg
 ---
 
-“Big Sur Theme” is my song, inspired by Big Sur, California’s coastal beauty and natural splendour. Throughout the trip, Jack Kerouac’s Big Sur was on my mind.
+“Big Sur Theme,” my song inspired by California’s coastal beauty, was shaped by Jack Kerouac’s Big Sur throughout the trip.
 
